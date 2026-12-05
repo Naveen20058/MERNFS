@@ -1,0 +1,21 @@
+<script>
+    let numbers = [5, -2, 0, 8, -4, 0];
+    let positive = 0;
+    let negative = 0;
+    let zeros = 0;
+    for (let i = 0; i < numbers.length; i++) {
+        if (numbers[i] > 0) {
+            positive++;
+        }
+        else if (numbers[i] < 0) {
+            negative++;
+        }
+        else {
+            zeros++;
+        }
+    }
+    console.log("positive", positive);
+    console.log("negative", negative);
+    console.log("zeros", zeros);
+
+</script>
